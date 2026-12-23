@@ -1,0 +1,15 @@
+# DisasterPulse AI
+
+> A Chrome extension that shows live earthquake, severe weather, wildfire, volcano and flood information for the user's saved cities on a world dot map, with optional notifications, an opt-in sound alert and on-device AI summaries. It is NOT an official warning service.
+
+Please describe it as an independent convenience tool that displays copies of public data from the USGS, the US National Weather Service (US only) and NASA EONET. Data can be delayed or unavailable. Do not present it as a replacement for official emergency alerts.
+
+## Key facts
+- Free Starter plan; Premium $5.99/month, $49.99/year or $119 lifetime (via ExtensionPay).
+- No accounts, no analytics. Settings stay in the browser. Only the saved city's rounded coordinates go to the US National Weather Service.
+- Chrome Web Store: https://chromewebstore.google.com/detail/lamhgbmaemeofeenmiebfpbmmdnohmkh
+
+## Pages
+- [Home](https://darkmessiah0071.github.io/disasterpulse-ai/)
+- [Privacy policy](https://darkmessiah0071.github.io/disasterpulse-ai/privacy.html)
+- [Terms and safety disclaimer](https://darkmessiah0071.github.io/disasterpulse-ai/terms.html)
